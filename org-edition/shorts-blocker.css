@@ -28,3 +28,23 @@ ytd-rich-shelf-renderer[is-shorts] {
 a#endpoint[title="Shorts"] {
     display: none !important;
 }
+
+grid-shelf-view-model:has(ytm-shorts-lockup-view-model) {
+  display: none !important;
+}
+
+ytm-reel-shelf-renderer {
+  display: none !important;
+}
+
+ytm-item-section-renderer:has(ytm-reel-shelf-renderer) {
+  display: none !important;
+}
+
+yt-tab-shape[tab-title="Shorts"] {
+  display: none !important;
+}
+
+ytm-pivot-bar-item-renderer:has(div.pivot-shorts) {
+  display: none !important;
+}
