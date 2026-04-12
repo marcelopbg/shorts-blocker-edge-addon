@@ -12,7 +12,8 @@
     "tabs"
   ],
   "host_permissions": [
-    "https://www.youtube.com/*"
+    "https://www.youtube.com/*",
+    "https://m.youtube.com/*"
   ],
   "action": {
     "default_popup": "popup.html",

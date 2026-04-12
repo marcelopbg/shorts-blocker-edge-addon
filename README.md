@@ -21,6 +21,8 @@ Designed for personal use. Includes a popup with toggles to control blocking beh
 **What strict mode blocks that regular mode doesn't:**
 - Shorts appearing in video search results
 - Shorts tab and shelf on creator channel pages
+- Mobile Shorts shelf and grid (m.youtube.com)
+- Mobile Shorts tab and bottom navigation button
 
 ---
 
@@ -52,8 +54,8 @@ Designed for schools and organizations deploying via browser policy. No user int
 | Sidebar Shorts link | ✅ | ✅ | ✅ |
 | Search results Shorts | ❌ | ✅ | ❌ |
 | Creator channel Shorts | ❌ | ✅ | ❌ |
-| Mobile (m.youtube.com) | ❌ | ❌ | ✅ |
-| Mobile nav Shorts button | ❌ | ❌ | ✅ |
+| Mobile (m.youtube.com) | ❌ | ✅ | ✅ |
+| Mobile nav Shorts button | ❌ | ✅ | ✅ |
 | Redirect `/shorts` URL | ❌ | ❌ | ✅ |
 | User toggle | ✅ | ✅ | ❌ |
 | Policy deployable | ❌ | ❌ | ✅ |
