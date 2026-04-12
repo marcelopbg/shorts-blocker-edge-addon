@@ -38,11 +38,7 @@ const processTabChange = async (tabId) => {
     if (!isYouTubeUrl(tab.url)) return;
     const url = new URL(tab.url);
     if (SHORTS_PATH_PATTERN.test(url.pathname)) {
-        try {
-            await chrome.tabs.goBack(tabId);
-        } catch {
-            chrome.tabs.update(tabId, { url: `${url.origin}` });
-        }
+        chrome.tabs.update(tabId, { url: url.origin });
         return;
     }
     removeReels(tab);

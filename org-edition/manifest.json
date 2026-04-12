@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Shorts Blocker (Org Edition)",
-  "version": "1.0",
+  "version": "1.1",
   "description": "Blocks YouTube Shorts. Org edition for policy deployment, no GUI toggle.",
   "background": {
     "service_worker": "background.js"
