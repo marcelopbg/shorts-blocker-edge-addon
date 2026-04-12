@@ -2,9 +2,11 @@ Hide YouTube Shorts banners from home and subscription YouTube pages. Also, remo
 
 You can toggle or untoggle the blocker instantaneously and it'll take effect immediately in your active tab—no need to refresh the page.
 
-You can still actively browse your favorite creator's Shorts through their channels.
+Enable Strict Mode to also hide Shorts from video search results and creator channel pages.
+
+You can still actively browse your favorite creator's Shorts through their channels (unless Strict Mode is enabled).
 
 The code is open source, so feel free to contribute, clone, raise issues, or just look at it as needed.
 
-Please leave a star at the repo and review if you appreciate this tool!
+Please leave a star at the repo and leave a review if you appreciate this tool!
 https://github.com/marcelopbg/shorts-blocker-edge-addon

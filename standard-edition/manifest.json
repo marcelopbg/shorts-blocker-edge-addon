@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Shorts Blocker (Standard Edition)",
-  "version": "1.0",
+  "version": "1.3",
   "description": "Blocks YouTube Shorts. Standard edition with GUI toggle.",
   "background": {
     "service_worker": "background.js"

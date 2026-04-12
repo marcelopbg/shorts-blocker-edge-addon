@@ -2,6 +2,12 @@ Shorts Blocker (Org Edition) is a streamlined browser extension that automatical
 
 This makes it ideal for schools, organizations, or managed deployments. This edition is perfect for environments where policy-based control is required and user interaction should be minimized.
 
+Features:
+
+   - Hides Shorts shelf & navigation links on youtube.com and m.youtube.com
+   - Redirects direct navigation to /shorts back to the previous page
+   - No UI — always-on, policy-deployable
+
 For more details visit our GitHub repository:
 https://github.com/marcelopbg/shorts-blocker-edge-addon
 
