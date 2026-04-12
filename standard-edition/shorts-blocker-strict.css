@@ -1,0 +1,44 @@
+
+/* 
+Copyright (C) 2024 shorts-blocker-edge-addon contributors
+
+This file is part of shorts-blocker-edge-addon.
+
+shorts-blocker-edge-addon is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version.
+
+shorts-blocker-edge-addon is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with shorts-blocker-edge-addon. If not, see <https://www.gnu.org/licenses/>.
+*/
+
+ /* YT MOBILE SHORTS SHELF - another kind  */
+grid-shelf-view-model:has(ytm-shorts-lockup-view-model) {
+  display: none !important;
+}
+
+
+ /* YT MOBILE SHORTS SHELF (probably redudand and unecessary)  */
+ytm-reel-shelf-renderer {
+  display: none !important;
+}
+ /* YT MOBILE SHORTS SHELF */
+ytm-item-section-renderer:has(ytm-reel-shelf-renderer) {
+  display: none !important;
+}
+
+/* CREATOR'S CHANNEL SHORTS TAB */
+yt-tab-shape[tab-title="Shorts"] {
+  display: none !important;
+}
+
+/* MOBILE SHORTS TAB BUTTON */
+ytm-pivot-bar-item-renderer:has(div.pivot-shorts) {
+  display: none !important;
+}

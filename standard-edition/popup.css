@@ -20,8 +20,21 @@ h1 {
     margin-top: 20px;
 }
 
-.toggle-label {
-    margin-right: 10px;
+.option-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+    gap: 20px;
+}
+
+.option-row:last-child {
+    margin-bottom: 0;
+}
+
+.option-label {
+    font-size: 0.95em;
+    color: #ccc;
 }
 
 .toggle-btn {
