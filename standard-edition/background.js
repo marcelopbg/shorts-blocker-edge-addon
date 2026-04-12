@@ -12,7 +12,6 @@ chrome.tabs.onActivated.addListener(({ tabId }) => {
 chrome.tabs.onUpdated.addListener((tabId) => {
     processTabChange(tabId);
 })
-
 chrome.storage.onChanged.addListener(async () => {
     const { id } = await getCurrentTab();
     processTabChange(id);
@@ -74,6 +73,7 @@ const processTabChange = async (tabId) => {
     const { isShortsBlocked, isStrictMode } = data.options;
     if (isShortsBlocked === true) {
         if (isStrictMode === true) {
+            removeReels(tab);
             removeReelsStrict(tab);
         } else {
             UndoRemoveReelsStrict(tab);
