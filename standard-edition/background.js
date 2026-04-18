@@ -39,28 +39,21 @@ const getCurrentTab = async () => {
 
 const removeReels = async (tab) => {
     await chrome.scripting.insertCSS({
-        files: ['shorts-blocker.css'],
+        files: ['shorts-blocker.css', 'shorts-blocker-strict-remover.css'],
         target: { tabId: tab.id }
     });
 }
 
 const removeReelsStrict = async (tab) => {
     await chrome.scripting.insertCSS({
-        files: ['shorts-blocker-strict.css'],
+        files: ['shorts-blocker.css', 'shorts-blocker-strict.css'],
         target: { tabId: tab.id }
     });
 }
 
 const UndoRemoveReels = async (tab) => {
     await chrome.scripting.insertCSS({
-        files: ['shorts-blocker-remover.css'],
-        target: { tabId: tab.id }
-    });
-}
-
-const UndoRemoveReelsStrict = async (tab) => {
-    await chrome.scripting.insertCSS({
-        files: ['shorts-blocker-strict-remover.css'],
+        files: ['shorts-blocker-remover.css', 'shorts-blocker-strict-remover.css'],
         target: { tabId: tab.id }
     });
 }
@@ -71,16 +64,17 @@ const processTabChange = async (tabId) => {
     if (!isYouTubeUrl(tab.url)) return;
     const data = await chrome.storage.sync.get("options");
     const { isShortsBlocked, isStrictMode } = data.options;
-    if (isShortsBlocked === true) {
-        if (isStrictMode === true) {
-            removeReels(tab);
-            removeReelsStrict(tab);
-        } else {
-            UndoRemoveReelsStrict(tab);
-            removeReels(tab);
-        }
-    } else {
-        UndoRemoveReels(tab);
-        UndoRemoveReelsStrict(tab);
+
+    if (isShortsBlocked === true && isStrictMode === true) {
+        removeReelsStrict(tab);
+        return;
     }
+    if (isShortsBlocked === true && isStrictMode === false) {
+        removeReels(tab);
+        return;
+    }
+
+    UndoRemoveReels(tab);
+
+
 }

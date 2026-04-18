@@ -20,8 +20,8 @@ along with shorts-blocker-edge-addon. If not, see <https://www.gnu.org/licenses/
 ytd-reel-shelf-renderer {
     display: inherit !important;
 }
-ytd-rich-shelf-renderer {
-    display: inherit !important;
+ytd-rich-shelf-renderer[is-shorts] {
+    display: flex !important;
 }
 
 a#endpoint[title="Shorts"] {
